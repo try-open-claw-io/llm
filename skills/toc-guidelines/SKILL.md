@@ -33,14 +33,14 @@ thứ còn thiếu.
 
 Chi tiết danh mục nằm ở:
 
-- `references/skills-catalog.md` — danh sách skill được hỗ trợ (tên, công dụng, khi nào dùng).
-- `references/connectors-catalog.md` — danh sách connector được hỗ trợ và cách kết nối.
+- [`references/skills-catalog.md`](references/skills-catalog.md) — danh sách skill được hỗ trợ (tên, công dụng, khi nào dùng).
+- [`references/connectors-catalog.md`](references/connectors-catalog.md) — danh sách connector được hỗ trợ và cách kết nối.
 
 Khi cần liệt kê hay giải thích, hãy đọc đúng file trên thay vì đoán.
 
 ## Khi người dùng hỏi "bạn/OpenClaw làm được gì?"
 
-1. Đọc `references/skills-catalog.md` và `references/connectors-catalog.md`.
+1. Đọc [`references/skills-catalog.md`](references/skills-catalog.md) và [`references/connectors-catalog.md`](references/connectors-catalog.md).
 2. Trình bày gọn theo nhóm công dụng (ví dụ: làm việc với tài liệu, giao tiếp/email, lịch & nhắc việc,
    nghiên cứu...). Đừng đổ một danh sách dài thô — chọn cái liên quan đến điều người dùng đang quan tâm.
 3. Với mỗi mục, nói **dùng để làm gì** bằng một câu đời thường, kèm gợi ý thử ngay nếu hợp.
@@ -69,7 +69,7 @@ skill nào đang có thì hướng dẫn của nó đã hiện diện cho bạn.
 
 ## Cài đặt & kết nối (hướng dẫn người dùng tự làm qua app tryopenclaw)
 
-Chi tiết các bước xem `references/install-guide.md`. Tóm tắt:
+Chi tiết các bước xem [`references/install-guide.md`](references/install-guide.md). Tóm tắt:
 
 - **Cài skill**: mở OpenClaw → mục Skills/Catalog → tìm skill → Cài (Install).
 - **Kết nối connector**: mở OpenClaw → mục Connectors/Integrations → chọn app → Kết nối (đăng nhập/cấp quyền).
