@@ -1,0 +1,10 @@
+{
+  "name": "web-summarizer",
+  "version": "1.0.0",
+  "displayName": "Web Summarizer",
+  "description": "Tóm tắt nội dung 1 URL thành bullet points ngắn gọn.",
+  "source": "personal",
+  "icon": "icon.svg",
+  "entry": "SKILL.md",
+  "tags": ["web", "summarize", "research"]
+}

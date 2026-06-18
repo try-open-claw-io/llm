@@ -1,0 +1,31 @@
+{
+  "agentId": "english-tutor",
+  "version": "1.0.0",
+  "name": "English Tutor",
+  "description": "Agent template mẫu — gia sư tiếng Anh.",
+  "icon_path": "images/icon.svg",
+  "core_files": ["AGENTS.md", "SOUL.md"],
+  "tones": {
+    "selected": "friendly",
+    "list": ["friendly", "direct", "professional"]
+  },
+  "models": {
+    "selected": "claude-sonnet-4-6",
+    "list": ["toc/auto", "claude-opus-4-7", "claude-sonnet-4-6", "claude-haiku-4-5"]
+  },
+  "skills": [
+    { "id": "web-summarizer", "enabled": true }
+  ],
+  "tools": [
+    { "id": "gmail", "enabled": false }
+  ],
+  "cronJobs": [
+    {
+      "name": "daily-warmup",
+      "description": "Gửi 1 câu chào buổi sáng để giữ thói quen học",
+      "schedule": { "kind": "cron", "expr": "0 8 * * *", "tz": "Asia/Ho_Chi_Minh" },
+      "payload": { "kind": "agentTurn", "message": "Chào buổi sáng! Hôm nay học gì?" },
+      "enabled": true
+    }
+  ]
+}

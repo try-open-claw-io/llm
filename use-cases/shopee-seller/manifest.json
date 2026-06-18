@@ -1,0 +1,12 @@
+{
+  "name": "shopee-seller",
+  "version": "1.0.0",
+  "displayName": "Shopee Seller Assistant",
+  "description": "Bundle mẫu: gói plugin + agent + skill để cài 1 trợ lý bán hàng Shopee lên instance.",
+  "contents": {
+    "plugins": ["openclaw-starter"],
+    "agents": ["english-tutor"],
+    "skills": ["web-summarizer"]
+  },
+  "install": "install.sh"
+}

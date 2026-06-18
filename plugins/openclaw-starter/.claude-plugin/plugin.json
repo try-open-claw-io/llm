@@ -1,0 +1,10 @@
+{
+  "name": "openclaw-starter",
+  "description": "Plugin khởi đầu cho OpenClaw",
+  "version": "0.1.0",
+  "author": {
+    "name": "OpenClaw",
+    "email": "dev@tryopenclaw.io"
+  },
+  "homepage": "https://github.com/try-open-claw-io/llm"
+}

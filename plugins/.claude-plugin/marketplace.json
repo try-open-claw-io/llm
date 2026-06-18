@@ -1,0 +1,19 @@
+{
+  "name": "openclaw",
+  "owner": {
+    "name": "OpenClaw",
+    "email": "dev@tryopenclaw.io"
+  },
+  "metadata": {
+    "description": "Plugin marketplace cho OpenClaw — add bằng: /plugin marketplace add try-open-claw-io/llm",
+    "version": "0.1.0"
+  },
+  "plugins": [
+    {
+      "name": "openclaw-starter",
+      "source": "./openclaw-starter",
+      "description": "Plugin khởi đầu — 1 skill mẫu để verify marketplace hoạt động",
+      "version": "0.1.0"
+    }
+  ]
+}
